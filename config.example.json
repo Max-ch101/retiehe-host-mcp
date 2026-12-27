@@ -1,0 +1,16 @@
+{
+  "apiKey": "YOUR_RTH_API_KEY",
+  "domain": "mysite",
+  "apiBaseUrls": [
+    "https://api.retiehe.com",
+    "https://api-overseas.retiehe.com",
+    "https://api-eo.retiehe.com"
+  ],
+  "userAgent": "Mozilla/5.0 (win32) RTHHostHelper/6.2.2",
+  "requestTimeoutMs": 60000,
+  "maxRetries": 3,
+  "retryBackoffMs": 1000,
+  "maxFileBytes": 5242880,
+  "maxConcurrentUploads": 4,
+  "verifyAfterDeploy": true
+}

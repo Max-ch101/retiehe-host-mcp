@@ -1,0 +1,32 @@
+{
+  "name": "retiehe-host-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for deploying web projects to Retinbox (热铁盒) Web Hosting. Created with WorkBuddy.",
+  "author": "Created with WorkBuddy (https://www.workbuddy.cn/)",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "retiehe-host-mcp": "server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "smoke": "node smoke-test.js",
+    "test": "node test-deploy.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "retiehe",
+    "retinbox",
+    "hosting",
+    "deploy",
+    "热铁盒",
+    "workbuddy"
+  ],
+  "license": "MIT"
+}
