@@ -4,8 +4,7 @@
 
 [![Built with WorkBuddy](https://img.shields.io/badge/Built%20with-WorkBuddy-6366f1?style=flat-square)](https://www.workbuddy.cn/)
 
-<img width="240" alt="M8ven Verified" src="https://github.com/user-attachments/assets/64ae7e3b-2195-42e2-9f93-bfbd7c74b571" />
-
+[![M8ven Score](https://m8ven.ai/badge/mcp/max-ch101-retiehe-host-mcp-6n9xkh?v=0a7810cfd500151ebd647c59a533b6b1)](https://m8ven.ai/mcp/max-ch101-retiehe-host-mcp-6n9xkh?s=readme)
 
 一个 MCP 服务，让 WorkBuddy / Claude / 任意 MCP 客户端直接把本地网页项目部署到[热铁盒网页托管](https://docs.retiehe.com/host/auto-deploy.html)。
 
